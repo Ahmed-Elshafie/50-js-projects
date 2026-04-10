@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css?family=Lato&display=swap');
+
+* {
+  box-sizing: border-box;
+  border: none;
+  outline: none;
+}
+
+:root {
+  --text-color: #edf3ff;
+  --baground-color: #42bcde;
+  --subheading-color: #97a7ca;
+  --placeholder-color: #c3cdde;
+  --primary-1-color: #101623;
+  --secondary-color: #f7f7f7;
+  --secondary-hover-color: #333e58;
+  --scrollbar-color: #aba7a7;
+  --success-color: #2ecc71;
+  --primary-color: #0ab7ce;
+  --primary-text: #0998a4;
+  --error-color: #e74c3c;
+}
+body {
+  background: #2f3542 url('img/bg.jpg') no-repeat left center/cover;
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1,
+h3 {
+  margin-bottom: 0;
+}
+
+p {
+  line-height: 1.5;
+  margin: 0;
+}
+
+.play-again {
+  padding: 8px 15px;
+  border: 0;
+  background: #f4f4f4;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.msg {
+  font-size: 1.5em;
+  margin-top: 40px;
+}
+
+.box {
+  border: 1px solid yellow;
+  display: inline-block;
+  font-size: 30px;
+  margin: 20px;
+  padding: 10px;
+}

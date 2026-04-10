@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  background-image: url(https://images.pexels.com/photos/19714454/pexels-photo-19714454.jpeg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 70vh;
+}
+
+#myH1 {
+  font-size: 4rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  background-color: rgb(196, 235, 242);
+  color: #04547d;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+#display {
+  font-size: 5rem;
+  font-family: monospace;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #03aed2;
+}
+
+#controls button {
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 10px;
+  min-width: 125px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  transition: background-color 0.3s;
+}
+
+#statBtn {
+  background-color: #205e94;
+}
+#statBtn:hover {
+  background-color: hsl(208, 78%, 23%);
+}
+#stopBtn {
+  background-color: #d23332;
+}
+#stopBtn:hover {
+  background-color: hsl(0, 77%, 28%);
+}
+#resetBtn {
+  background-color: #20b380;
+}
+#resetBtn:hover {
+  background-color: rgb(16, 125, 81);
+}

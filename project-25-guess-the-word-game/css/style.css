@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: none;
+  /* outline: none; */
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background-color: #0077b6;
+}
+
+:root {
+  --color-primary: #6a5cff;
+  --color-primary-dark: #4b3acc;
+  --color-accent: #ffdd57;
+  --color-card: #ffffff;
+  --color-input: #f0f0ff;
+  --color-text: #2b2b2b;
+  --color-placeholder: #a0a0a0;
+  --color-border: #d0d0ff;
+  --color-gradient: linear-gradient(135deg, #6a5cff, #ffdd57);
+}
+
+h1 {
+  text-align: center;
+  padding: 20px;
+  margin: 0 0 50px;
+  background-color: #00b4d8;
+}
+
+h2 {
+  margin-bottom: 40px;
+}
+.guess-game {
+  text-align: center;
+  width: 1000px;
+  margin: 20px auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  .game-area {
+    .inputs {
+      > div {
+        margin-bottom: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        span {
+          font-size: 30px;
+          margin-right: 15px;
+          font-weight: bold;
+        }
+      }
+      .disabled-inputs {
+        opacity: 0.5;
+        pointer-events: none;
+        cursor: not-allowed;
+      }
+      input {
+        margin: 0 5px;
+        width: 60px;
+        height: 60px;
+        text-align: center;
+        font-size: 50px;
+        /* caret-color: var(--color-primary); */
+        background-color: #f0f0ff;
+        /* border-bottom: 3px solid var(--color-text); */
+        &:focus {
+          outline-color: #00b4d8;
+        }
+        &.yes-in-place {
+          background-color: var(--color-primary);
+          border: var(--color-primary);
+          color: #fff;
+        }
+        &.not-in-place {
+          background-color: var(--color-accent);
+          border: var(--color-accent);
+          color: #fff;
+        }
+        &.no {
+          background-color: var(--color-border);
+          border: var(--color-border);
+          color: #fff;
+        }
+      }
+    }
+  }
+  .key-colors {
+    .key-color {
+      display: flex;
+      align-items: center;
+      padding: 15px;
+      background-color: #fff;
+      margin-bottom: 10px;
+
+      .key {
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        margin-right: 10px;
+        &.in-place {
+          background-color: var(--color-primary);
+        }
+        &.not-in-place {
+          background-color: var(--color-accent);
+        }
+        &.no {
+          background-color: var(--color-border);
+        }
+      }
+      .key-text {
+        font-size: 20px;
+        font-weight: bold;
+      }
+    }
+  }
+}
+
+.control {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  width: 500px;
+}
+
+button.disabled-inputs,
+button.hint.disabled-inputs,
+button.check.disabled-inputs {
+  opacity: 0.5;
+  pointer-events: none;
+  cursor: not-allowed;
+}
+
+.control button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.control .check {
+  background-color: #4caf50;
+  color: white;
+  flex: 1;
+}
+
+.control button.check:hover {
+  background-color: #45a049;
+}
+
+.control .hint {
+  background-color: #ffdd57;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.control .hint span {
+  font-size: 18px;
+}
+
+.control .hint:hover {
+  background-color: #fde894;
+}
+
+.message {
+  text-align: center;
+  font-weight: bold;
+  font-size: 20px;
+  margin-top: 20px;
+  span {
+    font-weight: bold;
+    display: block;
+    font-size: 30px;
+    color: var(--color-border);
+    text-transform: capitalize;
+    margin-top: 10px;
+  }
+  p {
+    margin-top: 15px;
+  }
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #90e0ef;
+}

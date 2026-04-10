@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: none;
+  outline: none;
+}
+
+:root {
+  --text-color: #edf3ff;
+  --baground-color: #42bcde;
+  --subheading-color: #97a7ca;
+  --placeholder-color: #c3cdde;
+  --primary-color: #101623;
+  --secondary-color: #f7f7f7;
+  --secondary-hover-color: #333e58;
+  --scrollbar-color: #aba7a7;
+  --success-color: #2ecc71;
+  --error-color: #e74c3c;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: var(--baground-color);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+h2 {
+  text-align: center;
+  color: var(--baground-color);
+  margin: 0 0 20px;
+}
+
+.container {
+  background-color: var(--secondary-color);
+  border-radius: 5px;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  width: 400px;
+}
+
+.form {
+  padding: 30px;
+}
+
+.form-control {
+  margin-bottom: 10px;
+  padding-bottom: 20px;
+  position: relative;
+}
+.form-control label {
+  color: #bfc9d1;
+  display: block;
+  margin-bottom: 5px;
+}
+.form-control input {
+  border: 2px solid var(--text-color);
+  border-radius: 4px;
+  color: var(--primary-color);
+  display: block;
+  margin-bottom: 5px;
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+}
+.form-control input:focus {
+  outline: 0;
+  border-color: var(--baground-color);
+}
+
+.form-control.success input {
+  border-color: var(--success-color);
+}
+.form-control.error input {
+  border-color: var(--error-color);
+}
+.form-control small {
+  color: var(--error-color);
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  visibility: hidden;
+}
+.form-control.error small {
+  visibility: visible;
+}
+
+.form button {
+  cursor: pointer;
+  background-color: var(--baground-color);
+  color: var(--secondary-color);
+  border: 2px solid var(--baground-color);
+  border-radius: 5px;
+  display: block;
+  font-size: 16px;
+  padding: 10px;
+  margin-top: 20px;
+  width: 100%;
+}

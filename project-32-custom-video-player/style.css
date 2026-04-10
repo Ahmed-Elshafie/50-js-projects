@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Questrial&display=swap');
+* {
+  box-sizing: border-box;
+  border: none;
+  outline: none;
+}
+
+:root {
+  --text-color: #edf3ff;
+  --baground-color: #42bcde;
+  --subheading-color: #97a7ca;
+  --placeholder-color: #c3cdde;
+  --primary-color: #101623;
+  --secondary-color: #f7f7f7;
+  --secondary-hover-color: #333e58;
+  --scrollbar-color: #aba7a7;
+  --success-color: #2ecc71;
+  --error-color: #e74c3c;
+}
+
+body {
+  font-family: 'Questrial', sans-serif;
+  background-color: var(--scrollbar-color);
+  display: flex;
+  flex-direction: column;
+  color: var(--text-color);
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+h1 {
+  color: var(--text-color);
+}
+
+.screen {
+  cursor: pointer;
+  width: 60%;
+  background-color: #000 !important;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.controls {
+  background-color: #333e58;
+  color: var(--text-color);
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  width: 60%;
+}
+.controls .btn {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+.controls .fa-play {
+  color: var(--success-color);
+}
+.controls .fa-stop {
+  color: var(--error-color);
+}
+.controls .fa-pause {
+  color: var(--text-color);
+}
+.controls .timestamp {
+  color: var(--text-color);
+  font-weight: bold;
+  margin-left: 10px;
+}
+.btn:focus {
+  outline: 0;
+}
+@media (max-width: 800px) {
+  .screen,
+  .controls {
+    width: 90%;
+  }
+}
